@@ -86,10 +86,11 @@ export function pageMetadata(lang: Language, cv = false): Metadata {
   const title = cv ? `Michal Gut | ${t.cv} · ${t.role}` : `Michal Gut | ${t.role} · IT/OT`
   const description = cv ? t.summary : t.intro
   const path = pagePath(lang, cv)
+  const images = [cv ? "/manufacturing.webp" : "/fractal-network.webp"]
   return {
     metadataBase: new URL(origin), title, description, authors: [{ name: "Michal Gut" }],
     alternates: { canonical: path, languages: { en: pagePath("en", cv), cs: pagePath("cs", cv), "x-default": pagePath("en", cv) } },
-    openGraph: { type: "website", siteName: "Michal Gut", title, description, url: path, locale: lang === "cs" ? "cs_CZ" : "en_US", images: ["/manufacturing.webp"] },
-    twitter: { card: "summary_large_image", title, description, images: ["/manufacturing.webp"] },
+    openGraph: { type: "website", siteName: "Michal Gut", title, description, url: path, locale: lang === "cs" ? "cs_CZ" : "en_US", images },
+    twitter: { card: "summary_large_image", title, description, images },
   }
 }

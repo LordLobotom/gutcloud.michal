@@ -4,7 +4,6 @@ import { copy, pagePath, pdfPath, type Language } from "@/lib/portfolio"
 import { SiteHeader } from "./site-header"
 import { Numblop, ProfileData } from "./ProfileDetails"
 import { Contact } from "./contact"
-
 import { WorkMilestones, WorkProfile } from "./WorkProfile"
 
 export function Portfolio({ lang }: { lang: Language }) {
@@ -26,7 +25,7 @@ export function Portfolio({ lang }: { lang: Language }) {
                 <a className="inline-flex items-center gap-2 text-sm font-semibold" href={pdfPath(lang)} download><ArrowDownToLine size={16} />{t.download}</a>
               </div>
             </div>
-            <Image priority src="/manufacturing.webp" width={1400} height={933} alt="" className="w-full rounded-xl border border-border" />
+            <Image priority src="/fractal-network.webp" width={1400} height={933} alt="" className="w-full rounded-xl border border-border" />
           </div>
           <dl className="metrics">
             {[[t.plants, "2"], [t.portfolio, "≈150"], [t.years, "2015"]].map(([label, value]) => (
