@@ -1,13 +1,13 @@
 # Michal Gut — Solution Architect & Tech Lead
 
-Personal portfolio for positioning Michal Gut as a solution architect / development team lead focused on ERP (SAP), integrations, data platforms, and MES/SCADA. The site is built with Next.js 16, Tailwind CSS, and is deployed via Docker behind Traefik.
+Personal portfolio for positioning Michal Gut as a solution architect / development team lead focused on ERP (SAP), integrations, data platforms, and MES/SCADA. The site is built with Next.js 16 and Tailwind CSS, then exported as static files for [michal.gutcloud.cz](https://michal.gutcloud.cz).
 
 ## Tech Stack
 
 - Next.js 16 (app router, React 19)
 - Tailwind CSS 4
 - TypeScript (strict mode)
-- Docker + Traefik
+- Nginx + Cloudflare Tunnel
 - IBM Plex Sans webfont via `next/font`
 
 ## Getting Started
@@ -35,14 +35,13 @@ Personal portfolio for positioning Michal Gut as a solution architect / developm
 
 ## Deployment
 
-Docker is the deployment path. The repository includes a Compose setup that matches production.
+Create the static production export:
 
 ```bash
-docker compose build --no-cache
-docker compose up -d
+pnpm build
 ```
 
-Traefik routes traffic to the `michal` service on the `traefik-public` network. Keep host rules unique and remove old containers so Traefik doesn’t round-robin outdated images.
+The files are written to `out/`. Nginx serves that directory on `127.0.0.1:8080`, and the existing Cloudflare Tunnel routes `michal.gutcloud.cz` to that origin. Validate and reload the shared Nginx service after rebuilding. The Docker and Traefik files remain available as a fallback.
 
 ## Environment
 

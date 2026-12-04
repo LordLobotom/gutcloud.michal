@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import { IBM_Plex_Sans } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
 import { ThemeProvider } from "@/components/theme-provider"
 import { SiteHeader } from "@/components/site-header"
 import "./globals.css"
@@ -12,6 +11,7 @@ const plex = IBM_Plex_Sans({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://michal.gutcloud.cz"),
   title: "Michal Gut — Solution Architect & Tech Lead (ERP, Integrations, Data, MES/SCADA)",
   description:
     "Solution Architect & Development Team Lead with hands-on .NET, Python, SQL. ERP & SAP integrations, data platforms, MES/SCADA, integrations, CI/CD. Hybrid/remote from Svitavy, CZ.",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Michal Gut — Solution Architect & Tech Lead",
     description:
       "Solution Architect & Development Team Lead with ERP & SAP integrations, data platforms, MES/SCADA, integrations, CI/CD.",
-    url: "https://michal-gutcloud.vercel.app",
+    url: "https://michal.gutcloud.cz",
     siteName: "Michal Gut Portfolio",
     locale: "en_US",
     type: "website",
@@ -52,7 +52,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="flex min-h-screen flex-col bg-background text-foreground">
             <SiteHeader />
             {children}
-            <Analytics />
           </div>
         </ThemeProvider>
       </body>

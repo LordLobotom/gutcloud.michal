@@ -16,6 +16,6 @@ A formal suite is not yet checked in, so new work should introduce component spe
 Keep commit subjects imperative and succinct (example: `Add Docker setup for Next.js deployment`) and separate unrelated changes. PRs should link to the relevant issue, include a short narrative, list verification steps (`pnpm lint`, `pnpm build`), and provide screenshots when UI shifts. Wait for the Vercel preview to pass and call out any env or migration changes.
 
 ## Deployment & Environment Notes
-Docker is the deployment target. Rebuild with `docker compose build --no-cache` and restart using `docker compose up -d`. Both staging and production requests come through Traefik on the `traefik-public` network; ensure service labels stay unique per host rule to avoid old containers serving traffic. Secrets belong in `.env` (not in git). Vercel is no longer used.
+Production is a static Next.js export served by Nginx through the existing Cloudflare Tunnel at `michal.gutcloud.cz`. Run `pnpm build` to generate `out/`, then validate and reload the shared Nginx service. Docker and Traefik files remain available as a fallback but are not the active production path. Secrets belong in `.env` (not in git). Vercel is no longer used.
 
 IMPORTANT: Never open or read `.env` files in this repo—use `.env.example` for configuration context. Keep `.env` local-only and ensure it remains gitignored.
