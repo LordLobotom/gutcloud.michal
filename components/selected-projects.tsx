@@ -1,11 +1,14 @@
 const projects = [
   {
-    name: "MESRAG (Open-Source)",
+    name: "Numblop",
     description:
-      "Lightweight RAG stack for industrial documentation. FastAPI backend for ingest and chunking, embeddings stored in Qdrant, chat UI in Next.js, local LLM served by Ollama. Demonstrates practical AI delivery inside constrained OT environments.",
-    outcome: "Clear deployment instructions and guardrails let plant teams validate the workflow without exposing data externally.",
-    link: "https://github.com/LordLobotom/MESRAG",
-    linkLabel: "→ GitHub: github.com/LordLobotom/MESRAG",
+      "I built Numblop, a multiplication game for children. It brings back the facts a child finds difficult and revisits familiar ones as they progress from choosing an answer to recalling it independently.",
+    outcome: "I designed the practice logic, tested and localized the game, and published it through GutCloud Games.",
+    links: [
+      { label: "Numblop website", href: "https://numblop.gutcloud.cz/" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=cz.gutcloud.numblop" },
+      { label: "App Store", href: "https://apps.apple.com/app/6840947873" },
+    ],
   },
   {
     name: "ERP ↔ Data Warehouse Integration",
@@ -44,12 +47,12 @@ export function SelectedProjects() {
               <h3 className="text-xl font-semibold text-foreground">{project.name}</h3>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{project.description}</p>
               <p className="mt-4 text-sm font-medium text-foreground">{project.outcome}</p>
-              {project.link ? (
-                <p className="mt-4 text-sm text-primary underline-offset-4 hover:underline">
-                  <a href={project.link} target="_blank" rel="noopener noreferrer">
-                    {project.linkLabel ?? "View project"}
-                  </a>
-                </p>
+              {project.links ? (
+                <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-primary">
+                  {project.links.map(({ href, label }) => (
+                    <li key={href}><a className="underline underline-offset-4" href={href}>{label}</a></li>
+                  ))}
+                </ul>
               ) : null}
             </article>
           ))}

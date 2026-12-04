@@ -1,6 +1,6 @@
 # Michal Gut — Solution Architect & Tech Lead
 
-Personal portfolio for positioning Michal Gut as a solution architect / development team lead focused on ERP (SAP), integrations, data platforms, and MES/SCADA. The site is built with Next.js 16 and Tailwind CSS, then exported as static files for [michal.gutcloud.cz](https://michal.gutcloud.cz).
+Personal portfolio for positioning Michal Gut as a manufacturing IT/OT enterprise and solution architect focused on ERP (SAP), integrations, data platforms, and MES/SCADA. The site is built with Next.js 16 and Tailwind CSS, then exported as static files for [michal.gutcloud.cz](https://michal.gutcloud.cz).
 
 ## Tech Stack
 
@@ -32,6 +32,12 @@ Personal portfolio for positioning Michal Gut as a solution architect / developm
    pnpm lint
    pnpm build
    ```
+
+## Updating the CV
+
+English pages live at `/` and `/cv/`, and Czech pages at `/cs/` and `/cs/cv/`. Edit shared copy in `lib/portfolio.ts` and the CV layout in `components/CurriculumVitae.tsx`. The old `/cv.html` address forwards to the Czech CV.
+
+After a CV edit, open each CV in Chromium and use Print → Save as PDF with A4 paper, 100% scale and browser headers and footers disabled. Save the two-page outputs to `public/Michal-Gut-CV-EN.pdf` and `public/Michal-Gut-CV.pdf` (Czech), then rebuild. Each language’s download buttons use its own file.
 
 ## Deployment
 

@@ -4,10 +4,10 @@ import { MoonStar, SunMedium } from "lucide-react"
 import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
 
-export function ThemeToggle() {
+export function ThemeToggle({ lang }: { lang: "cs" | "en" }) {
   const { resolvedTheme, setTheme } = useTheme()
   const isDark = resolvedTheme === "dark"
-  const label = isDark ? "Switch to light theme" : "Switch to dark theme"
+  const label = lang === "cs" ? (isDark ? "Přepnout na světlý motiv" : "Přepnout na tmavý motiv") : isDark ? "Switch to light theme" : "Switch to dark theme"
 
   return (
     <Button

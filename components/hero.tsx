@@ -7,10 +7,10 @@ export function Hero() {
       <div className="mx-auto flex max-w-[900px] flex-col items-center text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.32em] text-primary sm:text-sm">Michal Gut</p>
         <h1 className="mt-5 text-5xl font-semibold tracking-tight text-foreground sm:text-6xl md:text-7xl">
-          Solution Architect & Tech Lead — ERP, Integrations, Data, MES/SCADA
+          Enterprise &amp; Solution Architect
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-muted-foreground">
-          I design pragmatic systems and keep a hands-on edge — from ERP & SAP integrations to data platforms, industrial apps, and secure, maintainable code.
+          I design manufacturing systems and SAP integrations for Saint-Gobain ADFORS CZ’s plants in Litomyšl and Hodonice. My work connects production equipment, MES/SCADA and enterprise data platforms.
         </p>
         <ul className="mt-8 grid gap-4 text-sm text-muted-foreground sm:grid-cols-3">
           {[
@@ -37,9 +37,13 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" size="lg" className="gap-2">
-            <a href="#projects">
-              View projects
-            </a>
+            <a href="/cv.html" hrefLang="cs">Read CV (Czech)</a>
+          </Button>
+          <Button asChild variant="outline" size="lg">
+            <a href="/Michal-Gut-CV.pdf" download>Download CV (PDF, Czech)</a>
+          </Button>
+          <Button asChild variant="outline" size="lg">
+            <a href="#projects">View projects</a>
           </Button>
           <Button asChild variant="outline" size="lg" className="gap-2">
             <a href="mailto:emichalgut@gmail.com?subject=Website%20inquiry">

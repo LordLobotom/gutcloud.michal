@@ -122,3 +122,67 @@
     @apply bg-background text-foreground;
   }
 }
+
+:root {
+  --background: #faf9f5;
+  --foreground: #182f3e;
+  --primary: #176860;
+  --primary-foreground: #fff;
+  --border: #d3dddb;
+}
+.dark {
+  --background: #10232c;
+  --foreground: #e6eff0;
+  --card: #192f39;
+  --primary: #82d3bc;
+  --primary-foreground: #10232c;
+  --border: #384d54;
+}
+@layer components {
+  .frame { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section-space { @apply py-12 md:py-16; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[.13em] text-primary; }
+  .action { @apply inline-flex w-fit cursor-pointer items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90; }
+  main h2 { @apply text-3xl font-semibold tracking-tight; }
+  article h3, .cv h3 { @apply text-xl font-semibold tracking-tight; }
+  .section-lead { @apply mt-3 max-w-2xl leading-relaxed text-muted-foreground; }
+  .metrics { @apply grid grid-cols-3 gap-3 border-y border-border py-5; }
+  .metrics div + div { @apply border-l border-border pl-3 sm:pl-8; }
+  .metrics dd { @apply text-2xl font-medium tracking-tight sm:text-4xl; }
+  .metrics dt { @apply mt-1 text-xs text-muted-foreground sm:text-sm; }
+  .scope-card { @apply rounded-xl border border-border bg-card p-5; }
+  .scope-card p, .detail-row p { @apply mt-2 text-sm leading-relaxed text-muted-foreground; }
+  .feature-project { @apply rounded-xl border border-border bg-primary/5 p-6 sm:p-8; }
+  .detail-row { @apply border-b border-border py-6; }
+  .contact-form { @apply grid gap-3 text-sm; }
+  .contact-form label { @apply grid gap-1 font-medium; }
+  .contact-form input, .contact-form textarea { @apply rounded-md border border-border bg-background px-3 py-2; }
+  .cv { @apply pb-12; }
+  .cv-heading { @apply flex flex-wrap items-center justify-between gap-5 py-10 md:py-14; }
+  .cv-heading h1 { @apply my-2 text-5xl font-semibold tracking-tight; }
+  .cv-heading a:not(.action) { @apply underline underline-offset-4; }
+  .cv section { @apply grid gap-4 border-t border-border py-7 md:grid-cols-[1fr_2.5fr]; }
+  .cv section h2 { @apply text-2xl; }
+  .cv section p, .cv dd { @apply leading-relaxed text-muted-foreground; }
+  .cv .timeline { @apply mt-5 border-l-2 border-primary/40 pl-5; }
+  .cv .cv-item { @apply mb-4; }
+  .cv article h3 { @apply mb-1; }
+  nav a:hover { @apply text-primary underline underline-offset-4; }
+}
+@page { size: A4; margin: 15mm 17mm; }
+@media print {
+  html, body, .cv { background: white !important; color: #182f3e !important; color-scheme: light; }
+  .cv { max-width: none; padding: 0; font-size: 10.5pt; --muted-foreground: #354856; --primary: #176860; --border: #b6c8c4; }
+  .cv-heading { padding: 0 0 12pt; border-top: 2pt solid #176860; }
+  .cv-heading .eyebrow { margin-top: 9pt; }
+  .cv section { display: block; padding: 10pt 0 4pt; }
+  .cv section h2 { margin-bottom: 6pt; font-size: 15pt; }
+  .cv article h3, .cv section h3 { font-size: 12pt; }
+  .cv .cv-item, .cv .timeline, .cv .feature-project { break-inside: avoid; }
+  .cv .cv-item { margin-bottom: 7pt; }
+  .cv .timeline { margin-top: 9pt; }
+  .cv-page-two { break-before: page; }
+  .cv .feature-project { padding: 8pt; }
+  .cv .feature-project p, .cv .feature-project div { margin-top: 3pt; }
+  .cv .action { display: none; }
+}
