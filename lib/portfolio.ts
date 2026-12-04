@@ -44,7 +44,6 @@ export const copy = {
     ],
     education: "Education and languages", degree: "BSc in Applied Informatics, Masaryk University · 2011–2015",
     languages: "Czech · native language　/　English · professional working proficiency",
-    plants: "manufacturing plants", portfolio: "applications in scope", years: "first year in manufacturing IT",
     location: "Svitavy, Czechia", availability: "Based in Svitavy. Available for hybrid or remote collaboration across Czechia and the EU.",
   },
   cs: {
@@ -76,7 +75,6 @@ export const copy = {
     ],
     education: "Vzdělání a jazyky", degree: "Bc., Aplikovaná informatika, Masarykova univerzita · 2011–2015",
     languages: "Čeština · rodný jazyk　/　Angličtina · pracovní úroveň",
-    plants: "výrobní závody", portfolio: "aplikací v portfoliu", years: "začátek praxe ve výrobním IT",
     location: "Svitavy, Česko", availability: "Žiji ve Svitavách. Jsem otevřený hybridní spolupráci i práci na dálku v Česku a EU.",
   },
 }

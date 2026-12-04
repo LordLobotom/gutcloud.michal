@@ -146,10 +146,6 @@
   main h2 { @apply text-3xl font-semibold tracking-tight; }
   article h3, .cv h3 { @apply text-xl font-semibold tracking-tight; }
   .section-lead { @apply mt-3 max-w-2xl leading-relaxed text-muted-foreground; }
-  .metrics { @apply grid grid-cols-3 gap-3 border-y border-border py-5; }
-  .metrics div + div { @apply border-l border-border pl-3 sm:pl-8; }
-  .metrics dd { @apply text-2xl font-medium tracking-tight sm:text-4xl; }
-  .metrics dt { @apply mt-1 text-xs text-muted-foreground sm:text-sm; }
   .scope-card { @apply rounded-xl border border-border bg-card p-5; }
   .scope-card p, .detail-row p { @apply mt-2 text-sm leading-relaxed text-muted-foreground; }
   .feature-project { @apply rounded-xl border border-border bg-primary/5 p-6 sm:p-8; }

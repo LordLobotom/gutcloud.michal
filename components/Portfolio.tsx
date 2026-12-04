@@ -27,11 +27,6 @@ export function Portfolio({ lang }: { lang: Language }) {
             </div>
             <Image priority src="/fractal-network.webp" width={1400} height={933} alt="" className="w-full rounded-xl border border-border" />
           </div>
-          <dl className="metrics">
-            {[[t.plants, "2"], [t.portfolio, "≈150"], [t.years, "2015"]].map(([label, value]) => (
-              <div key={label} className="flex flex-col-reverse"><dt>{label}</dt><dd>{value}</dd></div>
-            ))}
-          </dl>
         </section>
         <WorkProfile lang={lang} />
         <section className="frame pb-12" id="projects">
