@@ -7,7 +7,7 @@ const projects = [
     links: [
       { label: "Numblop website", href: "https://numblop.gutcloud.cz/" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=cz.gutcloud.numblop" },
-      { label: "App Store", href: "https://apps.apple.com/app/6840947873" },
+      { label: "App Store", href: "https://apps.apple.com/app/numblop-multiplication-game/id6840947873" },
     ],
   },
   {

@@ -22,7 +22,7 @@ export function Numblop({ lang }: { lang: Language }) {
       <div className="mt-4 flex flex-wrap gap-5 text-sm font-medium underline underline-offset-4">
         <a href="https://numblop.gutcloud.cz/">{lang === "cs" ? "Web hry" : "Game website"}</a>
         <a href="https://play.google.com/store/apps/details?id=cz.gutcloud.numblop">Google Play</a>
-        <a href="https://apps.apple.com/app/6840947873">App Store</a>
+        <a href="https://apps.apple.com/app/numblop-multiplication-game/id6840947873">App Store</a>
       </div>
     </article>
   )

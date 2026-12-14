@@ -37,7 +37,7 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" size="lg" className="gap-2">
-            <a href="/cv.html" hrefLang="cs">Read CV (Czech)</a>
+            <a href="/cs/cv/" hrefLang="cs">Read CV (Czech)</a>
           </Button>
           <Button asChild variant="outline" size="lg">
             <a href="/Michal-Gut-CV.pdf" download>Download CV (PDF, Czech)</a>
